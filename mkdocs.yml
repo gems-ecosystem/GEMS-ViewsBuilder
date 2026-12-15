@@ -1,3 +1,6 @@
+# Copyright 2026, RTE (https://www.rte-france.com)
+# SPDX-License-Identifier: MPL-2.0
+
 site_name: GEMS-ViewsBuilder
 site_description: Build aggregated Views from GEMS SimulationTables
 repo_url: https://github.com/AntaresSimulatorTeam/GEMS-ViewsBuilder
