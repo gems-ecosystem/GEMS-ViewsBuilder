@@ -114,3 +114,24 @@ uv run mkdocs serve
 ## 📄 License
 
 GEMS-ViewsBuilder is developed by [RTE](https://www.rte-france.com) and distributed under the [Mozilla Public License 2.0](LICENSE). The list of authors is in [AUTHORS.txt](AUTHORS.txt).
+
+## 🤝 Contributing
+
+Contributions are welcome. This repository follows the [contribution guide](https://github.com/gems-ecosystem/GEMS/blob/main/CONTRIBUTING.md), the [code of conduct](https://github.com/gems-ecosystem/GEMS/blob/main/CODE_OF_CONDUCT.md) and the [governance](https://github.com/gems-ecosystem/GEMS/blob/main/GOVERNANCE.md) of the GEMS project, kept in the GEMS repository.
+
+## 💬 Support
+
+Questions, bug reports and feature requests go to the [issue tracker](https://github.com/gems-ecosystem/GEMS-ViewsBuilder/issues) of this repository.
+Issues that concern another GEMS repository go to the tracker of that repository, listed in the contribution guide.
+
+Mailing list and chat channel: TO BE CONFIRMED BY THE MAINTAINERS.
+
+Project meetings: TO BE CONFIRMED BY THE MAINTAINERS.
+
+## 🔒 Security
+
+Do not report a security vulnerability in a public issue. Follow the [security policy](https://github.com/gems-ecosystem/GEMS/blob/main/SECURITY.md) of the GEMS project.
+
+## 🏷️ Releases
+
+Published versions are listed on [PyPI](https://pypi.org/project/gems-views-builder/) and on the [releases page](https://github.com/gems-ecosystem/GEMS-ViewsBuilder/releases). Changes are described in the [changelog](CHANGELOG.md).
