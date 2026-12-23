@@ -1,0 +1,68 @@
+name: "GemsPy update"
+description: Track updates to GEMS-ViewsBuilder triggered by a new GemsPy release
+title: "[GEMSPY UPDATE] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Triggered by a new [GemsPy](https://pypi.org/project/gemspy/) release that impacts GEMS-ViewsBuilder, which uses GemsPy to read and check systems, libraries and taxonomies.
+
+        The GemsPy release workflow already opens a triage issue in this repository. Use this form when the triage shows that a change is needed.
+
+  - type: input
+    id: gemspy_new_version
+    attributes:
+      label: New GemsPy Version
+      placeholder: "e.g. 0.4.0"
+    validations:
+      required: true
+
+  - type: input
+    id: gemspy_previous_version
+    attributes:
+      label: Version Pinned in `pyproject.toml`
+      placeholder: "e.g. 0.3.0"
+    validations:
+      required: true
+
+  - type: textarea
+    id: trigger
+    attributes:
+      label: Trigger
+      description: What changed in the new GemsPy release? Link to the changelog or release notes.
+    validations:
+      required: true
+
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impact Analysis
+      description: |
+        Assess the impact on:
+        - **Input loading**: are the GemsPy functions and classes used in `input/` and `loader.py` moved, renamed or changed?
+        - **Validation rules**: do the checks of `validation/` accept and reject the same files?
+        - **Views**: are metric values, columns or files expected to change?
+        - **Compatibility**: do existing studies need changes?
+    validations:
+      required: true
+
+  - type: textarea
+    id: validation_strategy
+    attributes:
+      label: Validation Strategy
+      description: How will correctness be validated after the GemsPy upgrade?
+    validations:
+      required: true
+
+  - type: textarea
+    id: checklist
+    attributes:
+      label: Checklist
+      value: |
+        - [ ] GemsPy changelog reviewed in full
+        - [ ] `pyproject.toml` and `uv.lock` updated to the new GemsPy version
+        - [ ] Code updated to align with the new GemsPy API if needed
+        - [ ] Tests pass (`uv run pytest tests/`)
+        - [ ] Type checking, linting and formatting pass (`uv run pre-commit run --all-files`)
+        - [ ] Documentation updated if needed (`docs/`)
+        - [ ] `CHANGELOG.md` entry added under `Unreleased`
