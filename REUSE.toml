@@ -1,0 +1,25 @@
+# Copyright 2026, RTE (https://www.rte-france.com)
+# SPDX-License-Identifier: MPL-2.0
+
+version = 1
+
+# Files without a license header: formats without comments, documentation,
+# test data read as is by the code, generated files and packaging
+# configuration.
+[[annotations]]
+path = [
+  ".gitignore",
+  "*.md",
+  ".github/*.md",
+  ".github/ISSUE_TEMPLATE/*.yml",
+  "AUTHORS.txt",
+  "pyproject.toml",
+  "uv.lock",
+  "docs/**/*.md",
+  "docs/images/logo.png",
+  "docs/stylesheets/extra.css",
+  "resources/**/*.csv",
+  "resources/**/*.parquet",
+]
+SPDX-FileCopyrightText = "Copyright 2026, RTE (https://www.rte-france.com)"
+SPDX-License-Identifier = "MPL-2.0"

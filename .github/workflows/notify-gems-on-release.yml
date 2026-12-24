@@ -1,3 +1,6 @@
+# Copyright 2026, RTE (https://www.rte-france.com)
+# SPDX-License-Identifier: MPL-2.0
+
 # Open an issue in GEMS when a new GVB version is published on PyPI.
 # Requires the secret GEMS_REPO_PAT (fine-grained token with Issues: read and write on GEMS).
 
