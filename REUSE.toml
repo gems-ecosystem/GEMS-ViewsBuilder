@@ -10,6 +10,8 @@ version = 1
 path = [
   ".gitignore",
   "*.md",
+  ".github/*.md",
+  ".github/ISSUE_TEMPLATE/*.yml",
   "AUTHORS.txt",
   "pyproject.toml",
   "uv.lock",
