@@ -124,6 +124,8 @@ Contributions are welcome. This repository follows the [contribution guide](http
 Questions, bug reports and feature requests go to the [issue tracker](https://github.com/gems-ecosystem/GEMS-ViewsBuilder/issues) of this repository.
 Issues that concern another GEMS repository go to the tracker of that repository, listed in the contribution guide.
 
+General contact: <gems-ecosystem@rte-france.com>
+
 Mailing list and chat channel: TO BE CONFIRMED BY THE MAINTAINERS.
 
 Project meetings: TO BE CONFIRMED BY THE MAINTAINERS.
