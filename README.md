@@ -136,4 +136,4 @@ Do not report a security vulnerability in a public issue. Follow the [security p
 
 ## 🏷️ Releases
 
-Published versions are listed on [PyPI](https://pypi.org/project/gems-views-builder/) and on the [releases page](https://github.com/gems-ecosystem/GEMS-ViewsBuilder/releases). Changes are described in the [changelog](CHANGELOG.md).
+Published versions are listed on [PyPI](https://pypi.org/project/gems-views-builder/) and on the [releases page](https://github.com/AntaresSimulatorTeam/GEMS-ViewsBuilder/releases). Changes are described in the [changelog](CHANGELOG.md).
