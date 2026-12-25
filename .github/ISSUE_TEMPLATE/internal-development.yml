@@ -1,0 +1,74 @@
+name: "Bug fix, new feature or improvement"
+description: Track bug fixes, new features, or code improvements of GEMS-ViewsBuilder
+body:
+  - type: dropdown
+    id: component
+    attributes:
+      label: Affected Component
+      options:
+        - Command line (cli.py)
+        - Input loading (input/)
+        - Validation rules (validation/)
+        - Filtering and aggregation (aggregators/)
+        - View building and output files (view/)
+        - Documentation (docs/)
+        - Other (specify in description)
+    validations:
+      required: true
+
+  - type: dropdown
+    id: change_type
+    attributes:
+      label: Type of Change
+      options:
+        - Bug fix
+        - New feature
+        - Performance improvement
+        - Refactoring, dependency update or CI
+        - Documentation
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: |
+        What change is being proposed and why?
+        For a bug: GEMS-ViewsBuilder version, command line used, expected result and actual result or error message.
+    validations:
+      required: true
+
+  - type: textarea
+    id: output_impact
+    attributes:
+      label: Views Output Impact
+      description: |
+        Are the metric values, the columns or the files of the Views expected to change?
+        - If yes: describe the before/after difference and why it is intended.
+        - If no: this must be confirmed via tests.
+    validations:
+      required: true
+
+  - type: textarea
+    id: validation_strategy
+    attributes:
+      label: Validation Strategy
+      description: |
+        Describe the validation approach:
+        - Which unit tests cover the changed component (`tests/unit/`)?
+        - Which E2E tests confirm the content of the Views (`tests/e2e/`)?
+    validations:
+      required: false
+
+  - type: textarea
+    id: checklist
+    attributes:
+      label: Checklist
+      value: |
+        - [ ] Affected modules identified
+        - [ ] Views output impact stated: change intended / no change intended
+        - [ ] Tests added or updated (`uv run pytest tests/`)
+        - [ ] Type checking, linting and formatting pass (`uv run pre-commit run --all-files`)
+        - [ ] Documentation updated if needed (`docs/`)
+        - [ ] `CHANGELOG.md` entry added under `Unreleased` if users see the change
